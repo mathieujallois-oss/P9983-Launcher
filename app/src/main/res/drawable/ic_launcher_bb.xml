@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:startColor="#262A30" android:endColor="#0A0B0D" />
+            <corners android:radius="14dp" />
+            <stroke android:width="2dp" android:color="#A8B0BC" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_blackberry_dots" android:top="14dp" android:bottom="14dp" android:left="10dp" android:right="10dp" />
+</layer-list>

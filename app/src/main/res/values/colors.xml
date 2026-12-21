@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="p9983_bg">#08090B</color>
+    <color name="p9983_surface">#121418</color>
+    <color name="p9983_key_top">#24272D</color>
+    <color name="p9983_key_bottom">#0F1114</color>
+    <color name="p9983_key_pressed">#3E444F</color>
+    <color name="p9983_silver">#D0D5DD</color>
+    <color name="p9983_silver_dim">#7D8590</color>
+    <color name="p9983_accent">#9BA4B5</color>
+</resources>

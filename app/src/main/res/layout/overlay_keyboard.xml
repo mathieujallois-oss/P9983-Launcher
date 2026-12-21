@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlayRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#08090B">
+
+    <!-- Recent Apps Dock Bar (above keyboard) -->
+    <LinearLayout
+        android:id="@+id/dockBar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_p9983_dock"
+        android:paddingHorizontal="4dp">
+
+        <TextView
+            android:id="@+id/btnDockHome"
+            android:layout_width="34dp"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:text="⌂"
+            android:textColor="#D0D5DD"
+            android:textSize="18sp"
+            android:background="@drawable/bg_dock_tile"
+            android:layout_marginEnd="4dp" />
+
+        <HorizontalScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/llRecentApps"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center_vertical" />
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/btnToggleCollapse"
+            android:layout_width="30dp"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:text="▾"
+            android:textColor="#A8B0BC"
+            android:textSize="16sp"
+            android:background="@drawable/bg_dock_tile"
+            android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+    <!-- Collapsible Porsche Design P'9983 Keyboard Container -->
+    <LinearLayout
+        android:id="@+id/keyboardBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#090A0D">
+
+        <!-- Metallic Fret 0 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@drawable/bg_p9983_fret" />
+
+        <!-- Row 1 -->
+        <LinearLayout
+            android:id="@+id/row1"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="2dp"
+            android:paddingVertical="2dp" />
+
+        <!-- Metallic Fret 1 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@drawable/bg_p9983_fret" />
+
+        <!-- Row 2 -->
+        <LinearLayout
+            android:id="@+id/row2"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="2dp"
+            android:paddingVertical="2dp" />
+
+        <!-- Metallic Fret 2 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@drawable/bg_p9983_fret" />
+
+        <!-- Row 3 -->
+        <LinearLayout
+            android:id="@+id/row3"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="2dp"
+            android:paddingVertical="2dp" />
+
+        <!-- Metallic Fret 3 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@drawable/bg_p9983_fret" />
+
+        <!-- Row 4 -->
+        <LinearLayout
+            android:id="@+id/row4"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="2dp"
+            android:paddingVertical="2dp" />
+
+        <!-- Bottom BlackBerry Chin -->
+        <LinearLayout
+            android:id="@+id/bbChin"
+            android:layout_width="match_parent"
+            android:layout_height="28dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:background="@drawable/bg_p9983_chin">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ic_blackberry_dots"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BlackBerry"
+                android:textColor="#C2C9D4"
+                android:textSize="13sp"
+                android:letterSpacing="0.08"
+                android:fontFamily="sans-serif-light" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

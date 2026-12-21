@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.P9983Launcher" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/p9983_bg</item>
+        <item name="android:statusBarColor">@color/p9983_bg</item>
+        <item name="android:navigationBarColor">@color/p9983_bg</item>
+        <item name="colorPrimary">#8E949E</item>
+        <item name="colorOnPrimary">#08090B</item>
+        <item name="colorSecondary">#B8BEC8</item>
+    </style>
+</resources>

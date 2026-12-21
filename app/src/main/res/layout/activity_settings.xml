@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/p9983_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="P'9983 LAUNCHER — RÉGLAGES"
+            android:textColor="#E5E9F0"
+            android:textSize="18sp"
+            android:letterSpacing="0.06"
+            android:fontFamily="sans-serif-light"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Keyboard Layout Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DISPOSITION DU CLAVIER"
+            android:textColor="#8E96A3"
+            android:textSize="12sp"
+            android:layout_marginBottom="6dp" />
+
+        <RadioGroup
+            android:id="@+id/rgLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_dock_tile"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/rbAzerty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="AZERTY (FR)"
+                android:textColor="#ECEFF4" />
+
+            <RadioButton
+                android:id="@+id/rbQwerty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="QWERTY (P'9983)"
+                android:textColor="#ECEFF4" />
+        </RadioGroup>
+
+        <!-- Service & Permissions -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AUTORISATIONS &amp; CLAVIER PERSISTANT"
+            android:textColor="#8E96A3"
+            android:textSize="12sp"
+            android:layout_marginBottom="6dp" />
+
+        <Button
+            android:id="@+id/btnToggleOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activer / Redémarrer le clavier persistant"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnPermOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Autoriser l'affichage par-dessus les applis"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnPermAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Activer l'Accessibilité (écriture dans les applis)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnPermUsage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Accès utilisation (Dock d'applis récentes)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnDefaultHome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Définir comme Launcher par défaut"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Speed Keys Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RACCOURCIS CLAVIER (SPEED KEYS A–Z)"
+            android:textColor="#8E96A3"
+            android:textSize="12sp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Appui court sur l'accueil ou appui long depuis n'importe quelle application."
+            android:textColor="#6B7280"
+            android:textSize="11sp"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:id="@+id/llShortcuts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>

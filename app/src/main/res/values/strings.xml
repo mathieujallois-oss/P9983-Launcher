@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">P'9983 Launcher</string>
+    <string name="accessibility_desc">Permet au clavier persistant P'9983 d'écrire dans l'application en cours et de détecter les changements d'application.</string>
+</resources>
